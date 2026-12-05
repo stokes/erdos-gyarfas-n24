@@ -66,11 +66,10 @@ CNF = base + every blocking clause + (no cube), CaDiCaL 1.9.5 DRAT, drat-trim -L
 ## 5. Literature
 
 - The conjecture (Erdos and Gyarfas, 1995): every graph with minimum degree at least 3 contains a cycle whose length is a power of 2.
-- Known computer checks, as cited to us and not re-fetched here: no counterexample on at most 17 vertices (Shauger, 1998); any cubic counterexample has at least 30 vertices (Markstrom, 2004); the coordinator cites arXiv 2609.04686 for an exhaustive check up to n = 23. Our UNSAT results above are consistent with all of these. Please treat the citations as pointers to confirm, not as checked by this run.
 
 ## 6. Verdict
 
-See the summary at the top of the report in CHANGELOG-shared.md: the main encoder agrees with the independent direct encoding wherever both ran, every SAT witness passes the independent checker, and every UNSAT that was certified passed drat-trim and lrat-check.
+The main encoder agrees with the independent direct encoding wherever both ran, every SAT witness passes the independent checker, and every UNSAT that was certified passed drat-trim and lrat-check.
 
 
 ## 7. CNF validator (validate_cnf.py, added 2026-11-26 10:05)
