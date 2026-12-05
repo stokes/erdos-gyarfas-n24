@@ -1,0 +1,11 @@
+{
+ "nodes": 417,
+ "split": 51,
+ "leaves": 366,
+ "leaves_verified": 366,
+ "validate_pass": 366,
+ "screen": "VERIFIED",
+ "screen_cnf_sha256": "48d1eb58ccfbe02d18a8c2601906064445c26ef8798e4a7341bd66d46850beff",
+ "fails": [],
+ "pass": true
+}
